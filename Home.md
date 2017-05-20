@@ -1,4 +1,4 @@
-## MoodLamp API
+## MoodLamp Basic Assumptions
 
 This page describes the functions and what could be done with it.
 
