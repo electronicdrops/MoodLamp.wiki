@@ -11,6 +11,7 @@ The colors value follow the Color Wheel scheme or HUE. So you could pass a value
 
 360 - is a special value. Is used for the White Color
 
+![Color Wheel](https://github.com/electronicdrops/MoodLamp/blob/master/docs/color-wheel.gif)
 
 **Brightness**
 
